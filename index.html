@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokeboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="pokeball-header">
+        <img src="logo.png" alt="titulo", class="img-header">
+        <div class="pokeball-button"></div>
+    </header>
+
+    <main class="dashboard-container">
+        <section class="card pokedex-card">
+            <h2>Buscar Pokémon</h2>
+            
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Nome ou id de um pokémon">
+                <button id="searchButton">Pesquisar</button>
+            </div>
+
+            <div id="pokemonDisplay" class="pokemon-display">
+                <div class="sprite-container">
+                    <img id="pokeSprite" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png" alt="Sprite do Pokemon">
+                </div>
+                <div class="info-container">
+                    <h3 id="pokeName">Nenhum Pokémon</h3>
+                    <p><strong>Tipos:</strong> <span id="pokeTypes">---</span></p>
+                    <p><strong>Peso:</strong> <span id="pokeWeight">---</span></p>
+                    <p><strong>Altura:</strong> <span id="pokeHeight">---</span></p>
+                    <button id="btnAddTime" style="display: none; margin-top: 10px; padding: 5px 10px; background: #ffcb05; color: #333; border: none; border-radius: 5px; cursor: pointer;">Capturar (Adicionar ao Time)</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="card crud-card">
+            <h2>Meu Time</h2>
+            <ul id="listaTime" class="team-list">
+                <li><em>Seu time está vazio. Busque e capture um Pokémon</em></li>
+                </ul>
+        </section>
+
+        <section class="card chart-card">
+            <h2>Status Base do Pokémon</h2>
+            <div class="canvas-container">
+                <canvas id="statsChart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
